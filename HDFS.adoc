@@ -1,0 +1,62 @@
+== Lab 1: Manipulating the HDFS File System
+
+. Create the following directory structure in the root of HDFS:
+
+image:img.png[img.png]
+
+image:img_1.png[img_1.png]
+
+image:img_2.png[img_2.png]
+
+. In the Cours directory of CPP, create the files CoursCPP1, CoursCPP2, and
+ CoursCPP3. Then add content to the created files.
+
+image::image-2025-10-17-17-52-04-353.png[]
+
+image:img_4.png[img_4.png]
+
+. Display the contents of the files CoursCPP1, CoursCPP2, and CoursCPP3.
+
+image:img_5.png[img_5.png]
+
+. Copy the files CoursCPP1, CoursCPP2, and CoursCPP3 into the Cours directory of
+ JAVA.
+
+image:img_6.png[img_6.png]
+
+image:img_7.png[img_7.png]
+
+. Delete the file CoursCPP3 from the Cours directory of JAVA, and rename
+ CoursCPP1 and CoursCPP2 to CoursJAVA1 and CoursJAVA2, respectively.
+
+image:img_8.png[img_8.png]
+
+image:img_9.png[img_9.png]
+
+. Create a directory in the local file system containing the following files: TP1CPP,
+ TP2CPP, TP1JAVA, TP2JAVA, and TP3JAVA.
+
+image:img_10.png[img_10.png]
+
+image:img_11.png[img_11.png]
+
+. Copy the files TP1CPP and TP2CPP from the local file system to the TPs directory
+ inside the CPP directory
+
+image:img_12.png[img_12.png]
+
+. Copy the files TP1JAVA and TP2JAVA from the local file system to the TPs
+ directory inside the JAVA directory.
+
+image:img_13.png[img_13.png]
+
+. Display all the contents of the BDDC directory recursively.Supprimer le fichier
+ TP1CPP du répertoire TPs.
+
+image:img_14.png[img_14.png]
+
+image:img_15.png[img_15.png]
+
+. Delete the JAVA directory along with its contents.
+
+image:img_16.png[img_16.png]
